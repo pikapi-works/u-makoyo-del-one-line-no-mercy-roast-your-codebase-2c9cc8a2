@@ -1,0 +1,1 @@
+Our codebase has three auth systems, two of them 'temporary' since 2022, and the third is a comment that just says 'ask Dave' — Dave left in 2023.
